@@ -1,4 +1,4 @@
-"""EcoRoute demo app. Run: streamlit run app.py"""
+"""Overkill demo app. Run: streamlit run app.py"""
 import sys
 from pathlib import Path as _P
 sys.path.insert(0, str(_P(__file__).resolve().parents[1]))
@@ -6,12 +6,12 @@ from pathlib import Path
 import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
-from ecoroute.catalog import TASK_LABELS, LENGTH_TOKENS
-from ecoroute.recommend import Request, recommend, savings, concise_factor, pareto, OBJECTIVES
-from ecoroute.classify import classify, length_hint
-from ecoroute.evaluate import WORKLOADS
+from overkill.catalog import TASK_LABELS, LENGTH_TOKENS
+from overkill.recommend import Request, recommend, savings, concise_factor, pareto, OBJECTIVES
+from overkill.classify import classify, length_hint
+from overkill.evaluate import WORKLOADS
 
-st.set_page_config(page_title="EcoRoute · single prompt", page_icon="🌱", layout="wide")
+st.set_page_config(page_title="Overkill · single prompt", layout="wide")
 BLUE, ORANGE, AQUA, GREY = "#257de0", "#f47230", "#00b894", "#9c9c9c"
 
 
@@ -24,7 +24,7 @@ cat = load_catalog()
 models = sorted(cat["Model"].unique())
 UNITS = {"carbon": ("carbon_g", "gCO₂e"), "water": ("water_ml", "mL"), "energy": ("energy_wh", "Wh")}
 
-st.title("🌱 Single-prompt router")
+st.title("Single-prompt router")
 st.caption("Pick the lowest-footprint LLM setup that still meets the quality your task needs. "
            f"Data: {cat['Model'].nunique()} models, measurements up to {cat['measured_on'].max():%d %b %Y}. Runs offline, no API key.")
 
@@ -66,7 +66,7 @@ tab1, tab2, tab3 = st.tabs(["Recommendation", "Workload simulator", "Method & da
 
 with tab1:
     if r["feasible"] == 0:
-        st.info("No model meets every constraint, so EcoRoute keeps your baseline. Loosen the quality floor or latency limit.")
+        st.info("No model meets every constraint, so Overkill keeps your baseline. Loosen the quality floor or latency limit.")
     st.subheader(f"Use **{p['Model']}** ({p['Host']}) for {TASK_LABELS[task].lower()}")
     c1, c2, c3, c4, c5 = st.columns(5)
     pct = lambda x: f"{x:+.0f}%"
@@ -99,7 +99,7 @@ with tab1:
     fig.add_trace(go.Scatter(x=front[obj_col], y=front[q], mode="lines", name="Efficiency frontier",
                              line=dict(color="#191919", width=1.2, dash="dash", shape="hv"), hoverinfo="skip"))
     fig.add_hline(y=r["floor"], line=dict(color=ORANGE, width=1, dash="dot"), annotation_text="quality floor", annotation_position="bottom right")
-    for row, col, name in [(b, ORANGE, "Baseline"), (p, BLUE, "EcoRoute pick")]:
+    for row, col, name in [(b, ORANGE, "Baseline"), (p, BLUE, "Overkill pick")]:
         fig.add_trace(go.Scatter(x=[row[obj_col]], y=[row[q]], mode="markers+text", name=name, text=[row["Model"]], textposition="top center",
                                  marker=dict(color=col, size=14, line=dict(color="white", width=2))))
     fig.update_layout(height=430, xaxis_type="log", xaxis_title=f"{objective.title()} per query ({unit}, log scale)",
@@ -148,7 +148,7 @@ with tab3:
 Carbon = energy × grid carbon intensity. Water = energy × (site WUE / PUE + source WUE). Duration comes from measured
 time-to-first-token and tokens per second.
 
-**What EcoRoute does.** For the chosen task it keeps the models whose task benchmarks reach the quality floor
+**What Overkill does.** For the chosen task it keeps the models whose task benchmarks reach the quality floor
 (relative to your current model), applies your latency/host limits, refuses picks that are worse on any impact
 (no burden shifting), then picks the lowest footprint.
 

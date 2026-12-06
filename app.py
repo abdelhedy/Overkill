@@ -1,4 +1,4 @@
-"""EcoRoute project advisor. Run: streamlit run app.py   (opens in your browser, runs fully offline)
+"""Overkill project advisor. Run: streamlit run app.py   (opens in your browser, runs fully offline)
 
 Point it at a project folder (and optionally paste the prompt you are about to send). It works out which
 capabilities the project really needs, then recommends the lowest-footprint model that keeps your current
@@ -8,14 +8,14 @@ from pathlib import Path
 import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
-from ecoroute.catalog import TASK_LABELS, LENGTH_TOKENS
-from ecoroute.profiler import profile_folder, combine, required, CAPS
-from ecoroute.prompt_model import prompt_profile
-from ecoroute.attachments import attachment_profile, merge, _text
-from ecoroute import slm
-from ecoroute.recommend import recommend_profile, recommend_general, concise_factor, OBJECTIVES
+from overkill.catalog import TASK_LABELS, LENGTH_TOKENS
+from overkill.profiler import profile_folder, combine, required, CAPS
+from overkill.prompt_model import prompt_profile
+from overkill.attachments import attachment_profile, merge, _text
+from overkill import slm
+from overkill.recommend import recommend_profile, recommend_general, concise_factor, OBJECTIVES
 
-st.set_page_config(page_title="EcoRoute", page_icon="🌱", layout="wide")
+st.set_page_config(page_title="Overkill", layout="wide")
 BLUE, ORANGE, GREY = "#257de0", "#f47230", "#9c9c9c"
 ROOT = Path(__file__).resolve().parent
 
@@ -52,8 +52,8 @@ LEVELS = {1: "(minor)", 2: "(important)", 3: "(core)"}
 models = sorted(cat["Model"].unique())
 label = lambda c: TASK_LABELS.get(c, c)
 
-st.title("🌱 EcoRoute: right-size your LLM for your project")
-st.caption("Most people use one flagship model for everything. EcoRoute reads your project, finds the capabilities it actually "
+st.title("Overkill: right-size your LLM for your project")
+st.caption("Most people use one flagship model for everything. Overkill reads your project, finds the capabilities it actually "
            "needs (coding, maths, visual…) and picks the lowest-footprint model that keeps your quality on those. "
            f"Data: {cat['Model'].nunique()} models from the MindShift dataset, measured up to {cat['measured_on'].max():%d %b %Y}. "
            "Runs offline; your files never leave your machine.")

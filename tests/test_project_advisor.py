@@ -2,9 +2,9 @@ import subprocess, sys
 from pathlib import Path
 import pandas as pd
 import pytest
-from ecoroute.profiler import profile_folder, combine, required
-from ecoroute.prompt_model import prompt_profile
-from ecoroute.recommend import recommend_profile
+from overkill.profiler import profile_folder, combine, required
+from overkill.prompt_model import prompt_profile
+from overkill.recommend import recommend_profile
 
 ROOT = Path(__file__).parents[1]
 CAT = pd.read_csv(ROOT / "data" / "catalog.csv")

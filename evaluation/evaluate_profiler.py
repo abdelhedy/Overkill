@@ -7,8 +7,8 @@ import json, sys
 from pathlib import Path
 import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from ecoroute.profiler import profile_folder, required, CAPS
-from ecoroute.recommend import recommend_profile, recommend_general
+from overkill.profiler import profile_folder, required, CAPS
+from overkill.recommend import recommend_profile, recommend_general
 
 root = Path(sys.argv[1])
 prefix = sys.argv[2] if len(sys.argv) > 2 else "dev"

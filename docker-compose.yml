@@ -1,4 +1,4 @@
-# Local SLM for EcoRoute: Ollama on http://localhost:11434 with qwen2.5:1.5b.
+# Local SLM for Overkill: Ollama on http://localhost:11434 with qwen2.5:1.5b.
 #   docker compose up -d        then: streamlit run app.py
 services:
   ollama:

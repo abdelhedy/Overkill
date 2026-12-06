@@ -1,7 +1,7 @@
 import pandas as pd
 from pathlib import Path
-from ecoroute.recommend import Request, recommend, savings, concise_factor
-from ecoroute.classify import classify
+from overkill.recommend import Request, recommend, savings, concise_factor
+from overkill.classify import classify
 
 CAT = pd.read_csv(Path(__file__).parents[1] / "data" / "catalog.csv")
 
@@ -40,7 +40,7 @@ def test_app_runs():
 def test_catalog_is_rebuilt_from_the_clean_csv():
     """Single source of truth: data/catalog.csv must be exactly what catalog.py builds from the clean CSV."""
     import numpy as np
-    from ecoroute.catalog import load_clean, build_catalog
+    from overkill.catalog import load_clean, build_catalog
     root = Path(__file__).parents[1]
     new = build_catalog(load_clean(str(root / "data" / "llm_env_clean_all_rows.csv"))).sort_values(["Model", "length"]).reset_index(drop=True)
     old = CAT.sort_values(["Model", "length"]).reset_index(drop=True)

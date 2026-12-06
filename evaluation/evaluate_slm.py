@@ -1,4 +1,4 @@
-"""Evaluate the local SLM exactly as the app calls it (ecoroute.slm.judge through Ollama).
+"""Evaluate the local SLM exactly as the app calls it (overkill.slm.judge through Ollama).
 
 1. Complexity: public questions with KNOWN difficulty
    - MATH (Hendrycks) levels 1-5          -> Spearman correlation between level and predicted complexity
@@ -18,8 +18,8 @@ from pathlib import Path
 import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from ecoroute import slm
-from ecoroute.catalog import TASK_LABELS
+from overkill import slm
+from overkill.catalog import TASK_LABELS
 
 SCORED = ["coding", "visual", "math", "science_reasoning"]
 LABEL_TO_CAP = {v: k for k, v in TASK_LABELS.items()}

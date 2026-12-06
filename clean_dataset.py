@@ -1,7 +1,7 @@
-"""Step 1 of the EcoRoute pipeline: clean the MindShift challenge dataset.
+"""Step 1 of the Overkill pipeline: clean the MindShift challenge dataset.
 Drops redundant/broken columns, fixes formats, renames columns, adds documented flags (see docs/DATA_DICTIONARY.md).
 Usage: python clean_dataset.py data/master_environmental_dataset.csv data/
-Writes data/llm_env_clean_all_rows.csv (the official input of ecoroute/catalog.py) and llm_env_clean_measured_only.csv.
+Writes data/llm_env_clean_all_rows.csv (the official input of overkill/catalog.py) and llm_env_clean_measured_only.csv.
 """
 import sys, re, os
 import numpy as np, pandas as pd

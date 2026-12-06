@@ -1,7 +1,7 @@
 import io
 from pypdf import PdfWriter
-from ecoroute.attachments import attachment_profile, merge
-from ecoroute.profiler import required, combine
+from overkill.attachments import attachment_profile, merge
+from overkill.profiler import required, combine
 
 
 def test_image_requires_visual():

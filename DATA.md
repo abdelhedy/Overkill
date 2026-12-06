@@ -28,14 +28,14 @@ datasets: EleutherAI/hendrycks_math (MIT), allenai/ai2_arc (CC-BY-SA-4.0), opena
 AI-MO/aimo-validation-aime (AIME problems, public competition questions).
 
 **Cited for motivation only (no data imported):** OpenRouter public model rankings (which models are most used).
-The workload mixes (developer, student, business) are illustrative assumptions, stated in `ecoroute/evaluate.py`.
+The workload mixes (developer, student, business) are illustrative assumptions, stated in `overkill/evaluate.py`.
 
 ## One pipeline
 `clean_dataset.py` turns the master file into `data/llm_env_clean_all_rows.csv` (shipped; columns and flags in
-`docs/DATA_DICTIONARY.md`). `ecoroute/catalog.py` reads only that file. We checked that the catalog built this way is
+`docs/DATA_DICTIONARY.md`). `overkill/catalog.py` reads only that file. We checked that the catalog built this way is
 identical (max difference 1e-13) to the one built directly from the master file.
 
-## Audit of the challenge data and how EcoRoute handles it
+## Audit of the challenge data and how Overkill handles it
 | Issue | Scale | Handling |
 |---|---|---|
 | Values frozen (copied day to day) from about 18 May 2026 | 22,276 rows (37%) | Dropped; catalog uses the last 14 days of genuine measurements per model |

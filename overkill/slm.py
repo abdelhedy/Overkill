@@ -15,7 +15,7 @@ from collections import Counter
 from pathlib import Path
 
 OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://localhost:11434")
-DEFAULT_MODEL = os.environ.get("ECOROUTE_SLM", "qwen2.5:1.5b")
+DEFAULT_MODEL = os.environ.get("OVERKILL_SLM", "qwen2.5:1.5b")
 SKILLS = {"coding": "coding", "maths": "math", "science": "science_reasoning", "knowledge": "knowledge_qa",
           "writing": "instruction_following", "long_documents": "long_context", "agents": "agentic_tool_use",
           "visual": "visual"}

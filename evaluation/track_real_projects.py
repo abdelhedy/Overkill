@@ -4,9 +4,9 @@ import json, sys
 from pathlib import Path
 import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from ecoroute.profiler import profile_folder, required
-from ecoroute.recommend import recommend_profile
-from ecoroute.catalog import TASK_LABELS
+from overkill.profiler import profile_folder, required
+from overkill.recommend import recommend_profile
+from overkill.catalog import TASK_LABELS
 
 SCORED = ["coding", "visual", "math", "science_reasoning"]
 cat = pd.read_csv(Path(__file__).resolve().parents[1] / "data" / "catalog.csv")

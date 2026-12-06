@@ -1,4 +1,4 @@
-# EcoRoute: presentation outline (8 slides, ~5 minutes)
+# Overkill: presentation outline (8 slides, ~5 minutes)
 
 1. **Problem.** People use one flagship model for everything. In the challenge dataset, GPT-5 (high) emits about
    7.9 gCO₂e and 107 mL of water per 1,000-token answer, while a model that is just as good at *coding* (o3) emits

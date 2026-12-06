@@ -4,8 +4,8 @@ import json, sys
 from pathlib import Path
 import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from ecoroute.profiler import profile_folder, required
-from ecoroute.recommend import recommend_profile
+from overkill.profiler import profile_folder, required
+from overkill.recommend import recommend_profile
 
 SCORED = ["coding", "visual", "math", "science_reasoning"]
 root = Path(sys.argv[1]); labels = json.load(open(root / "labels.json"))

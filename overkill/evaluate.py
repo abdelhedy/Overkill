@@ -1,4 +1,4 @@
-"""Offline evaluation of EcoRoute against clearly defined baselines.
+"""Offline evaluation of Overkill against clearly defined baselines.
 
 Success metric: % reduction in carbon (and water) per query versus the baseline, subject to keeping
 >= 95% of the baseline's score on the benchmarks that match each task (quality retention).
@@ -44,7 +44,7 @@ def comparators(cat, baseline="GPT-5 (high)", length="Medium"):
     for t in TASKS:
         q = f"q_{t}"
         aware = recommend(cat, Request(task=t, baseline_model=baseline, length=length))["pick"]
-        for name, m in [("Task-aware EcoRoute", aware), ("One eco model for everything", one), ("Always the lowest-carbon model", cheapest)]:
+        for name, m in [("Task-aware Overkill", aware), ("One eco model for everything", one), ("Always the lowest-carbon model", cheapest)]:
             qv = m[q]
             rows.append(dict(task=t, strategy=name, model=m["Model"], carbon_saved_pct=100 * (1 - m["carbon_g"] / base["carbon_g"]),
                              quality_retained_pct=100 * qv / base[q] if pd.notna(qv) else float("nan"),

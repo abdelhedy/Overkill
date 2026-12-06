@@ -1,25 +1,25 @@
 task,strategy,model,carbon_saved_pct,quality_retained_pct,meets_floor
-coding,Task-aware EcoRoute,o3,82.63921470871128,98.75776397515526,True
+coding,Task-aware Overkill,o3,82.63921470871128,98.75776397515526,True
 coding,One eco model for everything,o3,82.63921470871128,98.75776397515526,True
 coding,Always the lowest-carbon model,Llama 3.1 8B,99.53741417012502,16.149068322981368,False
-math,Task-aware EcoRoute,o4-mini (high),85.38062307138935,96.80851063829788,True
+math,Task-aware Overkill,o4-mini (high),85.38062307138935,96.80851063829788,True
 math,One eco model for everything,o3,82.63921470871128,93.61702127659575,False
 math,Always the lowest-carbon model,Llama 3.1 8B,99.53741417012502,4.25531914893617,False
-science_reasoning,Task-aware EcoRoute,GPT-5 (medium),46.587683150303924,96.42857142857142,True
+science_reasoning,Task-aware Overkill,GPT-5 (medium),46.587683150303924,96.42857142857142,True
 science_reasoning,One eco model for everything,o3,82.63921470871128,91.96428571428571,False
 science_reasoning,Always the lowest-carbon model,Llama 3.1 8B,99.53741417012502,27.678571428571427,False
-knowledge_qa,Task-aware EcoRoute,Gemini 2.5 Flash (Vertex),95.3133795255159,95.40229885057471,True
+knowledge_qa,Task-aware Overkill,Gemini 2.5 Flash (Vertex),95.3133795255159,95.40229885057471,True
 knowledge_qa,One eco model for everything,o3,82.63921470871128,97.70114942528735,True
 knowledge_qa,Always the lowest-carbon model,Llama 3.1 8B,99.53741417012502,55.17241379310345,False
-instruction_following,Task-aware EcoRoute,GPT-5 mini (medium),87.41534208597365,97.26027397260275,True
+instruction_following,Task-aware Overkill,GPT-5 mini (medium),87.41534208597365,97.26027397260275,True
 instruction_following,One eco model for everything,o3,82.63921470871128,97.26027397260275,True
 instruction_following,Always the lowest-carbon model,Llama 3.1 8B,99.53741417012502,39.72602739726027,False
-long_context,Task-aware EcoRoute,GPT-5 (medium),46.587683150303924,96.05263157894737,True
+long_context,Task-aware Overkill,GPT-5 (medium),46.587683150303924,96.05263157894737,True
 long_context,One eco model for everything,o3,82.63921470871128,90.78947368421052,False
 long_context,Always the lowest-carbon model,Llama 3.1 8B,99.53741417012502,21.05263157894737,False
-agentic_tool_use,Task-aware EcoRoute,Grok 3 mini Reasoning (high) Fast,86.30226251194371,105.88235294117648,True
+agentic_tool_use,Task-aware Overkill,Grok 3 mini Reasoning (high) Fast,86.30226251194371,105.88235294117648,True
 agentic_tool_use,One eco model for everything,o3,82.63921470871128,95.29411764705883,True
 agentic_tool_use,Always the lowest-carbon model,Llama 3.1 8B,99.53741417012502,18.823529411764707,False
-visual,Task-aware EcoRoute,Gemini 2.5 Pro (AI Studio),94.49183308702648,101.35135135135135,True
+visual,Task-aware Overkill,Gemini 2.5 Pro (AI Studio),94.49183308702648,101.35135135135135,True
 visual,One eco model for everything,o3,82.63921470871128,94.5945945945946,False
 visual,Always the lowest-carbon model,Llama 3.1 8B,99.53741417012502,,False

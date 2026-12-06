@@ -3,7 +3,7 @@ import json, threading
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
 import pytest
-from ecoroute import slm
+from overkill import slm
 
 ANSWER = {"skills": {"coding": 3, "maths": 1, "visual": 0}, "complexity": 2, "answer_length": "short", "reason": "simple plot of a CSV"}
 

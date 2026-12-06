@@ -1,16 +1,16 @@
-# EcoRoute 🌱
+# Overkill
 
 **Right-size your LLM for your project: keep the quality you need, drop the carbon and water you don't.**
 
 Most people use one flagship model for everything. But a Django API needs a strong *coder*, not a model that is also
-top at visual reasoning and maths. EcoRoute is a local desktop app: point it at your project folder (and optionally
+top at visual reasoning and maths. Overkill is a local desktop app: point it at your project folder (and optionally
 paste the prompt you're about to send). It works out which capabilities the project actually needs, then picks the
 lowest-footprint model that keeps **≥ 95% of your current model's benchmark score on every needed capability**, using
 the challenge dataset's energy, carbon, water and benchmark columns. It also shows the *over-provisioning factor*
 (how many times more footprint your current model uses than the project needs) and the strengths you are paying for
 but not using. No API key, no internet, your files never leave your machine.
 
-![EcoRoute project advisor](docs/project_advisor.png)
+![Overkill project advisor](docs/project_advisor.png)
 
 ### Documents attached to the prompt
 You can also attach the files you would send with your prompt (images, PDFs, Word, slides, code, data). They are
@@ -23,11 +23,11 @@ project with a screenshot attached → keep GPT-5 (high), because o3 is below th
 
 ### Task complexity with a local SLM
 Rules see *what* a project contains, not *how hard* the task is: `import numpy` for a quick plot and for a custom
-optimiser look the same. EcoRoute therefore asks a **small language model running on your machine** (Qwen2.5 1.5B via
+optimiser look the same. Overkill therefore asks a **small language model running on your machine** (Qwen2.5 1.5B via
 [Ollama](https://ollama.com), no API key, nothing leaves the laptop) to read the prompt, attachment excerpts and a
 short project summary (file types, main imports, README start) and return a **level per skill** (0 not needed, 1 minor,
 2 important, 3 core; e.g. coding 3 + maths 1 → 75% / 25%), a **complexity from 1 to
-5** with a one-line reason, and the expected answer length (`ecoroute/slm.py`).
+5** with a one-line reason, and the expected answer length (`overkill/slm.py`).
 
 | Complexity | Example | Quality floor kept on every needed skill |
 |---|---|---|
@@ -79,12 +79,12 @@ Held-out errors: missed *agents* in a Discord bot and *science* in a chemistry l
 | | Carbon saved | Water saved | Projects meeting the quality floor |
 |---|---|---|---|
 | Capability-blind comparator | 83% | 83% | 4/10 held-out (5/16 dev) |
-| **EcoRoute, held-out** | **43%** | **43%** | **9/10** |
-| EcoRoute, dev | 62% | 64% | 16/16 |
-| EcoRoute with perfect profiling (upper bound) | 64% | 65% | 10/10 |
+| **Overkill, held-out** | **43%** | **43%** | **9/10** |
+| Overkill, dev | 62% | 64% | 16/16 |
+| Overkill with perfect profiling (upper bound) | 64% | 65% | 10/10 |
 
 The comparator saves more only because it silently drops quality on the skills the project needs (e.g. maths at 94%
-of baseline for a statistics homework). Baseline Claude 4.5 Sonnet: EcoRoute saves 64% carbon / 78% water on held-out
+of baseline for a statistics homework). Baseline Claude 4.5 Sonnet: Overkill saves 64% carbon / 78% water on held-out
 (9/10 meet floor). Baseline Gemini 2.5 Pro: already efficient, ≈ 0–1% savings, and the tool says "keep it".
 The single miss (Discord bot) is fixed by typing the prompt: with "Let the agent call our function tools and run
 multi-step actions", the *agents* need is added and the pick keeps the floor.
@@ -96,7 +96,7 @@ PyPI index (958,614 projects), source downloaded as published; 85% link to a Git
 "Topic" tags chosen by each package's own authors** (e.g. *Image Recognition* → visual, *Mathematics* → maths,
 *Physics/Bio-Informatics/Astronomy* → science). Sample A: 93 projects (seed 42). Sample C: 486 fresh projects
 (seed 7): 400 purely random + 86 more from the same random stream to reach 50 per skill. Rules frozen, each run once.
-Every project, its tags, what EcoRoute detected and recommended: `results/real_projects_tracking.csv`.
+Every project, its tags, what Overkill detected and recommended: `results/real_projects_tracking.csv`.
 
 | | Projects | Carbon saved | Water saved | Quality floor met | Visual P / R | Maths P / R | Science P / R |
 |---|---|---|---|---|---|---|---|
@@ -119,7 +119,7 @@ on a fresh random sample.
 ## Results: single-prompt router (second page of the app)
 Baseline always GPT-5 (high), quality floor 95%, 1,000-token answers, one task per prompt.
 
-| Task | EcoRoute pick | Carbon saved | Worst case* | Water saved | Quality kept |
+| Task | Overkill pick | Carbon saved | Worst case* | Water saved | Quality kept |
 |---|---|---|---|---|---|
 | Coding | o3 | 83% | 79% | 83% | 99% |
 | Maths | o4-mini (high) | 85% | 82% | 85% | 97% |
@@ -134,7 +134,7 @@ Baseline always GPT-5 (high), quality floor 95%, 1,000-token answers, one task p
 - **Workloads** (developer team, students, business office): about **79% less carbon and 80% less water**, rising to
   **84–85%** with a 30% shorter-answer policy, while every task keeps ≥ 95% quality.
 - **Why task-aware routing matters:** "always the lowest-carbon model" saves 99.5% but keeps only 26% of quality;
-  "one eco model for everything" meets the floor on only 4 of 7 tasks; task-aware EcoRoute meets it on 7 of 7.
+  "one eco model for everything" meets the floor on only 4 of 7 tasks; task-aware Overkill meets it on 7 of 7.
 - **Out-of-time check:** choosing with data up to 31 Mar 2026 and scoring on the latest measurements, all 8 picks
   are still available, still meet the quality floor, and still save 44–95% carbon.
 - **Honest limit:** if your baseline is already efficient (e.g. Gemini 2.5 Pro), savings are small (≈ 4% on average).
@@ -178,23 +178,23 @@ master_environmental_dataset.csv   (59,926 rows × 109 columns, challenge data)
         │  clean_dataset.py      step 1: parse formats, fix names, drop broken/redundant columns, rename to 66
         ▼                        documented columns + flags (docs/DATA_DICTIONARY.md)
 data/llm_env_clean_all_rows.csv   ← the single source of truth; everything below reads only this file
-        │  ecoroute/catalog.py   step 2: average duplicates, drop carried-forward rows, last 14 days of genuine
+        │  overkill/catalog.py   step 2: average duplicates, drop carried-forward rows, last 14 days of genuine
         ▼                        measurements, task scores from matching benchmarks, streamed-thinking correction
 data/catalog.csv  (61 models × 4 answer lengths)
-        │  ecoroute/recommend.py constraints: quality floor, latency, hosts, no burden shifting → minimise impact
+        │  overkill/recommend.py constraints: quality floor, latency, hosts, no burden shifting → minimise impact
         ▼
-app.py (project advisor)        ← ecoroute/profiler.py   project folder → capability weights + evidence
-pages/2_Single_prompt_router.py ← ecoroute/prompt_model.py prompt → capabilities (trained model or keyword rules)
+app.py (project advisor)        ← overkill/profiler.py   project folder → capability weights + evidence
+pages/2_Single_prompt_router.py ← overkill/prompt_model.py prompt → capabilities (trained model or keyword rules)
         │  recommend_profile(): every needed capability ≥ floor × baseline, no burden shifting, minimise impact
         │
-ecoroute/evaluate.py → results/*.csv  (per task, workloads, comparators, time split)
+overkill/evaluate.py → results/*.csv  (per task, workloads, comparators, time split)
 ```
 
 **Task → benchmarks:** coding = LiveCodeBench, SciCode, Terminal-Bench Hard · maths = AIME 2025 · science & hard
 reasoning = GPQA Diamond, Humanity's Last Exam · knowledge = MMLU-Pro · writing = IFBench · long documents = AA-LCR ·
 agents = τ²-Bench Telecom · visual = MMMU-Pro · general = mean of the seven text capabilities.
 
-**Project profiler (ecoroute/profiler.py):** scans file types and sizes (code, notebooks, images, PDFs, docs),
+**Project profiler (overkill/profiler.py):** scans file types and sizes (code, notebooks, images, PDFs, docs),
 library imports (e.g. `torchvision`/`cv2` → visual, `sympy`/`scipy.stats` → maths, `langchain`/tool schemas → agents,
 `rdkit`/`biopython` → science) and long documents. Strong library imports guarantee a minimum weight; writing is
 counted only from authored documents. Capabilities with weight ≥ 12% are "needed". Prompt and project are blended
@@ -218,6 +218,6 @@ wrong in the source data (see DATA.md). The project profiler is rule-based: on h
 visual/maths precision is low; see the independent test above. Benchmarks for visual exist for fewer models.
 
 ## Repository layout
-`app.py` project advisor · `pages/` single-prompt router · `ecoroute/` engine (`attachments.py` reads attached documents) · `evaluation/` profiler
+`app.py` project advisor · `pages/` single-prompt router · `overkill/` engine (`attachments.py` reads attached documents) · `evaluation/` profiler
 evaluation · `train_prompt_classifier.py` optional classifier · `run_evaluation.py` reproduces results · `results/` outputs ·
 `tests/` · `DATA.md` data disclosure and audit · `PRESENTATION.md` talk outline · `LICENSE` (MIT)

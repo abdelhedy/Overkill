@@ -1,6 +1,6 @@
 # Independent test on real projects (pre-registered before any prediction was run)
 
-Written 2026-12-06 02:45 UTC, before sampling or running the profiler. Rules in ecoroute/ are frozen (no changes after results).
+Written 2026-12-06 02:45 UTC, before sampling or running the profiler. Rules in overkill/ are frozen (no changes after results).
 
 ## Sample A: real open-source packages from PyPI (labels set by their authors)
 - Population: every project on the PyPI simple index (958,614 names).
