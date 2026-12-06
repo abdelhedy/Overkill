@@ -10,6 +10,8 @@ the challenge dataset's energy, carbon, water and benchmark columns. It also sho
 (how many times more footprint your current model uses than the project needs) and the strengths you are paying for
 but not using. No API key, no internet, your files never leave your machine.
 
+**Demo video:** [Overkill_demo.mp4](Overkill_demo.mp4)
+
 ![Overkill project advisor](docs/project_advisor.png)
 
 ### Documents attached to the prompt
@@ -40,14 +42,41 @@ shown in the app and switchable off. SLM skills are blended with the rule profil
 evidence. If Ollama is not running, the app falls back to the rules only.
 
 ```bash
-ollama pull qwen2.5:1.5b          # or, with Docker: docker exec -it ollama ollama pull qwen2.5:1.5b
+docker compose up -d              # Ollama on localhost:11434, pulls qwen2.5:1.5b once (kept in a volume)
+# or without Docker: ollama pull qwen2.5:1.5b
 streamlit run app.py              # the sidebar checkbox "Use the local SLM" is on by default
 ```
+The app reaches Ollama at `OLLAMA_URL` (default `http://localhost:11434`) and uses the model in `OVERKILL_SLM`
+(default `qwen2.5:1.5b`). If you start Ollama with `docker run` yourself, publish the port (`-p 11434:11434`).
 
 **Evaluation** (`evaluation/evaluate_slm.py`, or `colab/slm_evaluation.ipynb` on free Colab): complexity against
 public questions with known difficulty (MATH levels 1–5 → Spearman; ARC-Easy vs Challenge and GSM8K vs AIME → AUC),
 skills on the same 579 real projects next to the rules, and the SLM's own energy per call with CodeCarbon, compared
-with the ~19 Wh saved by one GPT-5 (high) → o3 switch. *Results: to be filled after the run.*
+with the ~19 Wh saved by one GPT-5 (high) → o3 switch.
+
+Results (`python evaluation/evaluate_slm.py --limit 40 --projects 150`, Qwen2.5 1.5B on CPU in Docker, prompt and
+mapping frozen; `results/slm_summary.json`, per item in `results/slm_complexity.csv` and `results/slm_skills.csv`):
+
+| Complexity test (40 items per group) | Result |
+|---|---|
+| MATH levels 1–5: Spearman | 0.23 (mean complexity 2.75 / 2.33 / 2.88 / 3.28 / 3.30) |
+| ARC-Easy vs ARC-Challenge: AUC | 0.47 |
+| GSM8K vs AIME: AUC | 0.74 |
+
+| Skills on 150 real projects (P / R) | Rules | SLM, any level | SLM, level ≥ 2 |
+|---|---|---|---|
+| Coding (150 projects) | 1.00 / 1.00 | 1.00 / 0.97 | 1.00 / 0.96 |
+| Visual (19) | 0.39 / 0.68 | 1.00 / 0.05 | – / 0.00 |
+| Maths (10) | 0.20 / 0.40 | 0.15 / 0.70 | 0.29 / 0.70 |
+| Science (18) | 0.50 / 0.39 | 0.25 / 0.89 | 0.21 / 0.33 |
+
+Cost: 4.9 s and 0.026 Wh per call (CodeCarbon estimate), about 750× less than the 19.3 Wh one switch saves.
+
+**What this shows, honestly:** the SLM adds recall where the rules are weakest (science 0.89 vs 0.39, maths 0.70 vs
+0.40) for a negligible energy cost, but it over-flags science and maths, which costs savings. It almost never sees
+*visual* from a text summary, so the rules keep that job. Complexity separates large gaps (grade-school vs competition
+maths) but not small ones (ARC-Easy vs Challenge is at chance) and rarely says 5, so the complexity → floor mapping is
+coarse. Reduced run (150 of 579 projects; maths has only 10 positives), so per-skill numbers are noisy.
 
 ## Target users
 Developers and students choosing which model to use for a given project; team leads setting a default model per
@@ -145,6 +174,7 @@ Baseline always GPT-5 (high), quality floor 95%, 1,000-token answers, one task p
 ```bash
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
+docker compose up -d                 # optional: local SLM (Ollama + qwen2.5:1.5b); without it the app uses the rules only
 streamlit run app.py                 # opens http://localhost:8501 in your browser, fully offline
 ```
 Click **Browse…** (or paste a path) to choose a project folder. The "Single prompt router" page is in the sidebar.
@@ -216,8 +246,11 @@ a proxy for quality on your own prompts; set a higher floor for critical work. S
 wrong in the source data (see DATA.md). The project profiler is rule-based: on held-out projects it misses about 1 need in 9
 (recall 0.89), so for critical work type your prompt or raise the floor. On 579 real PyPI projects (labels from their authors) science recall is 0.26 and
 visual/maths precision is low; see the independent test above. Benchmarks for visual exist for fewer models.
+The local SLM's complexity score is coarse (see its evaluation above), so the floor it sets is a rough guide; untick
+"Set the quality floor from task complexity" to keep a fixed floor.
 
 ## Repository layout
 `app.py` project advisor · `pages/` single-prompt router · `overkill/` engine (`attachments.py` reads attached documents) · `evaluation/` profiler
 evaluation · `train_prompt_classifier.py` optional classifier · `run_evaluation.py` reproduces results · `results/` outputs ·
-`tests/` · `DATA.md` data disclosure and audit · `PRESENTATION.md` talk outline · `LICENSE` (MIT)
+`tests/` · `docker-compose.yml` local SLM (Ollama) · `Overkill_demo.mp4` demo video · `DATA.md` data disclosure and audit ·
+`PRESENTATION.md` talk outline · `LICENSE` (MIT)
