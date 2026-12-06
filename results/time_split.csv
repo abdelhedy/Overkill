@@ -1,0 +1,10 @@
+task,pick_as_of,still_available,carbon_saved_pct_later,quality_retained_pct_later,meets_floor_later
+coding,Kimi K2 Thinking,True,82.0659124853257,98.13664596273291,True
+math,o4-mini (high),True,85.38062307138935,96.80851063829788,True
+science_reasoning,Grok 4,True,44.36709902234839,100.0,True
+knowledge_qa,Gemini 2.5 Flash (Vertex),True,95.3133795255159,95.40229885057471,True
+instruction_following,GPT-5 mini (medium),True,87.41534208597365,97.26027397260275,True
+long_context,GPT-5 (medium),True,46.587683150303924,96.05263157894737,True
+agentic_tool_use,Grok 3 mini Reasoning (high) Fast,True,86.30226251194371,105.88235294117648,True
+visual,Gemini 2.5 Pro (AI Studio),True,94.49183308702648,101.35135135135135,True
+general,Kimi K2 Thinking,True,82.0659124853257,97.71283354510801,True

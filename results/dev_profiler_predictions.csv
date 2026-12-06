@@ -1,0 +1,17 @@
+project,truth,predicted,exact,weights
+flask_webapp,coding,coding,True,coding:1.00
+react_frontend,coding,coding,True,coding:1.00
+data_analysis,"coding,math","coding,math",True,"coding:0.54, math:0.46"
+ml_training,"coding,math","coding,math",True,"coding:0.54, math:0.46"
+cv_detection,"coding,visual","coding,visual",True,"visual:0.60, coding:0.38, math:0.02"
+photo_archive,visual,visual,True,visual:1.00
+thesis_writing,"instruction_following,long_context","instruction_following,long_context",True,"long_context:0.72, instruction_following:0.28"
+legal_contracts,long_context,long_context,True,long_context:1.00
+blog_writing,instruction_following,instruction_following,True,instruction_following:1.00
+langchain_agent,"agentic_tool_use,coding","agentic_tool_use,coding",True,"coding:0.83, agentic_tool_use:0.17"
+scraper_bot,"agentic_tool_use,coding","agentic_tool_use,coding",True,"coding:0.85, agentic_tool_use:0.15"
+physics_sim,"coding,math,science_reasoning","coding,math,science_reasoning",True,"science_reasoning:0.39, math:0.38, coding:0.22"
+bioinformatics,"coding,science_reasoning","coding,science_reasoning",True,"coding:0.78, science_reasoning:0.18, math:0.04"
+rag_chatbot,"agentic_tool_use,coding,long_context","agentic_tool_use,coding,long_context",True,"long_context:0.49, coding:0.36, agentic_tool_use:0.15"
+finance_excel,math,math,True,math:1.00
+course_notes,"long_context,math","long_context,math",True,"math:0.60, long_context:0.30, science_reasoning:0.10"

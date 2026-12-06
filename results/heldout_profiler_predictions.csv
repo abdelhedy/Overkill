@@ -1,0 +1,11 @@
+project,truth,predicted,exact,weights
+django_api,coding,coding,True,coding:1.00
+kaggle_competition,"coding,math","coding,math,visual",False,"coding:0.42, math:0.31, visual:0.27"
+medical_imaging,"coding,visual","coding,visual",True,"visual:0.63, coding:0.37"
+marketing_docs,instruction_following,"instruction_following,long_context",False,"long_context:0.56, instruction_following:0.44"
+research_lit_review,"instruction_following,long_context","instruction_following,long_context",True,"long_context:0.83, instruction_following:0.17"
+discord_bot_tools,"agentic_tool_use,coding",coding,False,"coding:0.90, agentic_tool_use:0.10"
+stats_homework,"coding,math","coding,math",True,"coding:0.70, math:0.30"
+novel_manuscript,"instruction_following,long_context","instruction_following,long_context",True,"instruction_following:0.56, long_context:0.44"
+mobile_app,coding,"coding,visual",False,"coding:0.51, visual:0.49"
+chem_lab,"coding,math,science_reasoning","coding,instruction_following,math",False,"coding:0.43, instruction_following:0.27, math:0.26, science_reasoning:0.05"

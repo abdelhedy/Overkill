@@ -1,0 +1,5 @@
+data/master_environmental_dataset.csv
+__pycache__/
+.pytest_cache/
+models/
+.venv/

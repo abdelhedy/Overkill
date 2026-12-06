@@ -1,0 +1,9 @@
+capability,support,precision,recall
+agentic_tool_use,1,,0.0
+coding,7,1.0,1.0
+instruction_following,3,0.75,1.0
+knowledge_qa,0,,
+long_context,2,0.6666666666666666,1.0
+math,3,1.0,1.0
+science_reasoning,1,,0.0
+visual,1,0.3333333333333333,1.0

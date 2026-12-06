@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EcoRoute architecture</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: clear engineering explainer for a hackathon jury, calm and exact.
+   IDEA: an engineering datasheet: one wiring diagram, then labelled parts.
+   PICTURE: the full pipeline drawn large: two inputs streams meeting in the recommender.
+   COLOUR and TYPE: cobalt title strip, white, black, pale cobalt zones; Space Grotesk + Inter.
+   LAYOUT: narrow title strip, big diagram, grid of exact part panels, worked example. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b0d12,#e8ecf8);--mute:light-dark(#4a5163,#a4acc2);
+--co:#1240e0;--zone:light-dark(#eef2ff,#141b33);--line:light-dark(#c9d3f5,#2a3563);--ok:light-dark(#0b7a3e,#5fd394)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;margin:0}
+.strip{background:var(--co);color:#fff;padding:22px max(5vw,16px)}
+.strip h1{font-size:clamp(28px,4vw,44px);line-height:1.05;text-wrap:balance;max-width:1240px;margin:0 auto}
+.strip p{margin:8px auto 0;max-width:1240px;opacity:.92}
+.band{padding:clamp(24px,3.5vw,48px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.fig{background:var(--zone);border:1px solid var(--line);border-radius:6px;padding:12px}
+.fig svg{width:100%;height:auto;display:block;color:var(--ink)}
+figcaption{color:var(--mute);font-size:14px;margin-top:10px}
+h2{font-size:26px;line-height:1.15;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px}
+.part{border:1px solid var(--line);border-radius:6px;padding:16px;background:var(--bg)}
+.part h3{font-size:17px;margin-bottom:4px}
+.part .f{font:13px/1.4 Inter,sans-serif;color:var(--co);margin-bottom:8px}
+:root[data-theme=dark] .part .f{color:#8aa4ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .part .f{color:#8aa4ff}}
+.part p{margin:0;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:600;background:var(--zone)}
+td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.big{font:600 clamp(34px,5vw,52px)/1 "Space Grotesk",sans-serif;color:var(--ok)}
+.ex{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:24px;align-items:center}
+@media(max-width:700px){.ex{grid-template-columns:1fr}}
+.note{color:var(--mute);font-size:14px}
+</style>
+</head>
+<body>
+<header class="strip">
+  <h1>EcoRoute: how a project folder becomes a greener model choice</h1>
+  <p>Two streams meet in one decision: what your project needs, and what each model costs and can do.</p>
+</header>
+
+<section class="band"><div class="wrap">
+<figure class="fig" style="margin:0">
+<svg viewBox="0 0 1200 560" role="img" aria-label="Architecture: user inputs go through the needs profiler, the challenge dataset goes through cleaning and the catalog, both meet in the recommender, which outputs the recommended model, savings and evidence">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+<g font-family="Inter,sans-serif" font-size="13" fill="currentColor">
+  <!-- column headers -->
+  <text x="20" y="30" font-weight="600" font-size="14">YOUR SIDE</text>
+  <text x="20" y="330" font-weight="600" font-size="14">DATA SIDE</text>
+  <!-- inputs -->
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <rect x="20" y="50" width="170" height="54" rx="6"/><rect x="20" y="122" width="170" height="54" rx="6"/><rect x="20" y="194" width="170" height="54" rx="6"/>
+    <rect x="270" y="105" width="220" height="90" rx="6"/>
+    <rect x="20" y="350" width="170" height="64" rx="6"/><rect x="270" y="350" width="220" height="64" rx="6"/>
+    <rect x="20" y="460" width="170" height="64" rx="6"/><rect x="270" y="460" width="220" height="64" rx="6"/>
+    <rect x="610" y="440" width="220" height="90" rx="6"/>
+    <rect x="950" y="60" width="230" height="240" rx="6"/>
+  </g>
+  <rect x="610" y="190" width="220" height="150" rx="6" fill="#1240e0"/>
+  <text x="105" y="76" text-anchor="middle" font-weight="600">Project folder</text><text x="105" y="94" text-anchor="middle" font-size="12">code, docs, images</text>
+  <text x="105" y="148" text-anchor="middle" font-weight="600">Prompt</text><text x="105" y="166" text-anchor="middle" font-size="12">optional text</text>
+  <text x="105" y="220" text-anchor="middle" font-weight="600">Attachments</text><text x="105" y="238" text-anchor="middle" font-size="12">PDF, image, Word…</text>
+  <text x="380" y="134" text-anchor="middle" font-weight="600">Needs profiler</text>
+  <text x="380" y="154" text-anchor="middle" font-size="12">file types, imports, cues</text>
+  <text x="380" y="172" text-anchor="middle" font-size="12">→ weight per skill + evidence</text>
+  <text x="105" y="378" text-anchor="middle" font-weight="600">Challenge dataset</text><text x="105" y="396" text-anchor="middle" font-size="12">59,926 rows × 109 cols</text>
+  <text x="380" y="378" text-anchor="middle" font-weight="600">clean_dataset.py</text><text x="380" y="396" text-anchor="middle" font-size="12">fix formats, flags, 66 cols</text>
+  <text x="105" y="488" text-anchor="middle" font-weight="600">Cleaned CSV</text><text x="105" y="506" text-anchor="middle" font-size="12">single source of truth</text>
+  <text x="380" y="488" text-anchor="middle" font-weight="600">catalog.py</text><text x="380" y="506" text-anchor="middle" font-size="12">drop frozen rows, last 14 days</text>
+  <text x="720" y="470" text-anchor="middle" font-weight="600">Model catalog</text>
+  <text x="720" y="490" text-anchor="middle" font-size="12">61 models × 4 answer lengths</text>
+  <text x="720" y="508" text-anchor="middle" font-size="12">CO₂, water, energy, latency</text>
+  <text x="720" y="524" text-anchor="middle" font-size="12">+ score on 8 skills</text>
+  <g fill="#fff" text-anchor="middle"><text x="720" y="222" font-weight="600" font-size="15">Recommender</text>
+  <text x="720" y="250" font-size="12">keep ≥ 95% of your model's</text><text x="720" y="266" font-size="12">score on EVERY needed skill</text>
+  <text x="720" y="290" font-size="12">never worse on CO₂, water, energy</text><text x="720" y="314" font-size="12">pick the lowest footprint</text></g>
+  <text x="965" y="88" font-weight="600" font-size="14">You get</text>
+  <text x="965" y="118">• Recommended model</text><text x="965" y="146">• % CO₂ and water saved</text>
+  <text x="965" y="174">• Quality kept per skill</text><text x="965" y="202">• Over-provisioning ×</text>
+  <text x="965" y="230">• Strengths you don't use</text><text x="965" y="258">• Evidence: why each skill</text><text x="965" y="286">• Other good options</text>
+  <!-- arrows -->
+  <g stroke="currentColor" stroke-width="1.5" fill="none" marker-end="url(#a)">
+    <path d="M190 77H230V130H268"/><path d="M190 149H268"/><path d="M190 221H230V170H268"/>
+    <path d="M490 150H550V230H608"/>
+    <path d="M190 382H268"/><path d="M380 414V440H105V458"/><path d="M190 492H268"/><path d="M490 492H608"/>
+    <path d="M720 440V342"/><path d="M830 265H890V180H948"/>
+  </g>
+  <rect x="510" y="156" width="96" height="40" fill="var(--zone)"/>
+  <text x="558" y="174" text-anchor="middle" font-size="12">skills needed</text><text x="558" y="189" text-anchor="middle" font-size="12">+ weights</text>
+  <rect x="726" y="372" width="140" height="40" fill="var(--zone)"/>
+  <text x="732" y="390" font-size="12">footprint and</text><text x="732" y="405" font-size="12">skill scores</text>
+  <text x="285" y="432" font-size="12">writes</text>
+</g>
+</svg>
+<figcaption>Everything runs on your computer: no API key, no internet, your files never leave the machine. Arrows show the data flowing from left to right.</figcaption>
+</figure>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2>The parts, in plain words</h2>
+<div class="grid">
+  <div class="part"><h3>1. Needs profiler</h3><div class="f">profiler.py · attachments.py · prompt_model.py</div>
+  <p>Reads your folder like a person would: Python files mean coding, <i>torchvision</i> means images, equations mean maths, a 40-page PDF means long documents. Each skill gets a weight, and every weight comes with the evidence that produced it.</p></div>
+  <div class="part"><h3>2. Cleaning</h3><div class="f">clean_dataset.py</div>
+  <p>Turns the raw challenge file into one tidy table: fixes number formats and model names, and adds flags for problems we found (frozen copied rows, a coefficient change on 26 Oct 2025, hidden thinking time).</p></div>
+  <div class="part"><h3>3. Model catalog</h3><div class="f">catalog.py</div>
+  <p>For each model: its CO₂, water and energy per answer, and its score on 8 skills, taken from the dataset's benchmark columns (e.g. coding = LiveCodeBench, SciCode, Terminal-Bench).</p></div>
+  <div class="part"><h3>4. Recommender</h3><div class="f">recommend.py</div>
+  <p>Keeps only models that score at least 95% of your current model on every skill your project needs and are never worse on any impact, then picks the one with the smallest footprint.</p></div>
+  <div class="part"><h3>5. Desktop app</h3><div class="f">app.py (Streamlit, runs locally)</div>
+  <p>Browse to a folder, optionally type a prompt or attach files, choose your current model. The answer appears with savings, quality kept and the reasons.</p></div>
+  <div class="part"><h3>6. Evaluation</h3><div class="f">evaluation/ · tests/</div>
+  <p>26 labelled sample projects and 579 real open-source projects tagged by their own authors, tested once with frozen rules. 14 automated tests.</p></div>
+</div>
+</div></section>
+
+<section class="band" style="background:var(--zone)"><div class="wrap">
+<h2>What "savings" means: one worked example</h2>
+<div class="ex">
+<div>
+<p>Every answer an AI model writes uses electricity in a data centre. That electricity emits CO₂ and the data centre uses water for cooling. The challenge dataset gives these amounts per model, for one standard answer of about 1,000 tokens (word pieces). For a Django web project, the only skill needed is coding:</p>
+<table>
+<thead><tr><th>Per answer</th><th>GPT-5 (high), today</th><th>o3, recommended</th></tr></thead>
+<tbody>
+<tr><td>CO₂</td><td class="n">7.9 g</td><td class="n">1.4 g</td></tr>
+<tr><td>Water</td><td class="n">107 mL</td><td class="n">19 mL</td></tr>
+<tr><td>Coding score</td><td class="n">100%</td><td class="n">99%</td></tr>
+</tbody></table>
+<p class="note">Savings = (7.9 − 1.4) ÷ 7.9 = 83%. Footprints are estimates computed from measured speed and assumed hardware, as in the dataset; every model gets the same assumptions, so the percentage is robust.</p>
+</div>
+<div><div class="big">−83% CO₂</div><p style="margin:.4em 0 0">and −83% water, keeping 99% of the coding quality. GPT-5 (high) was <b>5.8×</b> bigger than this project needed.</p></div>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Results we can defend</h2>
+<table>
+<thead><tr><th>Test</th><th>Projects</th><th>CO₂ saved</th><th>Quality floor kept</th></tr></thead>
+<tbody>
+<tr><td>Real open-source projects, labels from their authors</td><td class="n">579</td><td class="n">53%</td><td class="n">89%</td></tr>
+<tr><td>Held-out sample projects</td><td class="n">10</td><td class="n">43%</td><td class="n">9 of 10</td></tr>
+<tr><td>Comparison: pick by overall score, ignore needed skills</td><td class="n">10</td><td class="n">83%</td><td class="n">4 of 10</td></tr>
+</tbody></table>
+<p class="note">Baseline: always GPT-5 (high). "Quality floor kept" = the recommended model keeps at least 95% of the baseline's benchmark score on every skill the project truly needs. Known weakness: scientific code is often read as maths.</p>
+</div></section>
+</body>
+</html>

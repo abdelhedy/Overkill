@@ -1,0 +1,94 @@
+project,truth,predicted,pick,carbon_saved,water_saved,meets_floor,worst_true_kept,t_coding,t_visual,t_math,t_science_reasoning,p_coding,p_visual,p_math,p_science_reasoning
+unicoda,coding,"coding,instruction_following",o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+clowdr,coding,"coding,science_reasoning",Grok 4,44.36709902234839,64.01819015612344,True,103.1055900621118,True,False,False,False,True,False,False,True
+ryft-sdk,coding,coding,o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+umlars_translator,coding,coding,o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+fathom,coding,coding,o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+django-cas-nge,coding,coding,o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+trossen-cloud-cli,coding,"coding,long_context",GPT-5 (high),0.0,0.0,True,100.0,True,False,False,False,True,False,False,False
+arduino-coldfire-bdm,coding,"coding,instruction_following",o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+payabli,coding,"coding,visual",GPT-5 (high),0.0,0.0,True,100.0,True,False,False,False,True,True,False,False
+business-python,coding,coding,o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+cache-tagging,coding,"coding,instruction_following",o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+distributed-curator,coding,"coding,math",Kimi K2 Thinking,82.0659124853257,76.76957379459022,True,98.13664596273291,True,False,False,False,True,False,True,False
+missing101703043,coding,coding,o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+ndclib,coding,coding,o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+ooo-macro-exchange,coding,coding,o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+Live-rocket,coding,"coding,instruction_following",o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+tactet,coding,"coding,visual",GPT-5 (high),0.0,0.0,True,100.0,True,False,False,False,True,True,False,False
+kotti2-tinymce,coding,"coding,visual",GPT-5 (high),0.0,0.0,True,100.0,True,False,False,False,True,True,False,False
+nunnari,coding,"coding,visual",GPT-5 (high),0.0,0.0,True,100.0,True,False,False,False,True,True,False,False
+fencepy,coding,"coding,instruction_following,visual",GPT-5 (high),0.0,0.0,True,100.0,True,False,False,False,True,True,False,False
+kivy-garden.ebs.cefkivy,coding,coding,o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+rddl2tf,coding,coding,o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+discomposer,coding,"visual,coding",GPT-5 (high),0.0,0.0,True,100.0,True,False,False,False,True,True,False,False
+liwancai-DirsFile,coding,"coding,instruction_following,visual",GPT-5 (high),0.0,0.0,True,100.0,True,False,False,False,True,True,False,False
+conda-recipe-upstream-validator,coding,"coding,instruction_following",o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+pyndows,coding,coding,o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+filabel-marekreimer,coding,coding,o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+cylimiter,"coding,math","coding,long_context",GPT-5 (high),0.0,0.0,True,100.0,True,False,True,False,True,False,False,False
+pixellab-cli,"coding,visual","coding,visual",GPT-5 (high),0.0,0.0,True,100.0,True,True,False,False,True,True,False,False
+frp-tunnel,coding,coding,o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+adk-skills-agent,coding,coding,o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+napari-quoll,"coding,visual","coding,instruction_following,visual",GPT-5 (high),0.0,0.0,True,100.0,True,True,False,False,True,True,False,False
+shh,coding,coding,o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+syllable-counter,coding,coding,o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+algobacktesting,"coding,math","coding,math",Kimi K2 Thinking,82.0659124853257,76.76957379459022,True,98.13664596273291,True,False,True,False,True,False,True,False
+pynzbget,coding,coding,o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+mycelyso-inspector,"coding,visual,science_reasoning","coding,visual",GPT-5 (high),0.0,0.0,True,100.0,True,True,False,True,True,True,False,False
+pyxis-harness-api,coding,"coding,visual",GPT-5 (high),0.0,0.0,True,100.0,True,False,False,False,True,True,False,False
+visea,coding,"coding,math",Kimi K2 Thinking,82.0659124853257,76.76957379459022,True,98.13664596273291,True,False,False,False,True,False,True,False
+dgec2,coding,"coding,instruction_following",o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+pymodaq-plugins-hinds,coding,coding,o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+redq,coding,"coding,instruction_following",o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+django_simple_redirects,coding,coding,o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+pycrypto-on-pypi,coding,coding,o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+shopee-pypaimon,coding,"coding,instruction_following",o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+concurrent-utils,coding,"coding,instruction_following",o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+samclipdiffusion,coding,"visual,coding,instruction_following",GPT-5 (high),0.0,0.0,True,100.0,True,False,False,False,True,True,False,False
+blessz,coding,"coding,instruction_following",o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+latticegeom,"coding,science_reasoning","coding,instruction_following,math,visual",GPT-5 (high),0.0,0.0,True,100.0,True,False,False,True,True,True,True,False
+kotti_site_settings,coding,coding,o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+mcp-bastion-bedrock,coding,coding,o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+fastapi-mock-service,coding,coding,o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+antchain-jzqproducta,coding,"coding,instruction_following",o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+django-property-filter,coding,"coding,instruction_following",o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+django-prefetch-utils,coding,coding,o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+muygpys,"coding,math","coding,long_context,math",GPT-5 (high),0.0,0.0,True,100.0,True,False,True,False,True,False,True,False
+actontext,coding,"coding,instruction_following",o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+easyflake,coding,coding,o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+swarmauri_auth_idp_aws,coding,coding,o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+egyptian-arabizi-franco,coding,"coding,instruction_following",o3,82.63921470871128,82.63921470871128,True,98.75776397515526,True,False,False,False,True,False,False,False
+transmaths,"coding,math","coding,instruction_following",o3,82.63921470871128,82.63921470871128,False,93.61702127659575,True,False,True,False,True,False,False,False
+soccer-cv,"coding,visual","coding,visual,math",GPT-5 (high),0.0,0.0,True,100.0,True,True,False,False,True,True,True,False
+imageprism,"coding,visual","visual,coding,long_context",GPT-5 (high),0.0,0.0,True,100.0,True,True,False,False,True,True,False,False
+ayolo,"coding,visual","coding,visual",GPT-5 (high),0.0,0.0,True,100.0,True,True,False,False,True,True,False,False
+kanjigrid,"coding,visual","coding,visual",GPT-5 (high),0.0,0.0,True,100.0,True,True,False,False,True,True,False,False
+slida,"coding,visual","coding,visual",GPT-5 (high),0.0,0.0,True,100.0,True,True,False,False,True,True,False,False
+roadnoise,"coding,science_reasoning","coding,math",Kimi K2 Thinking,82.0659124853257,76.76957379459022,False,94.64285714285714,True,False,False,True,True,False,True,False
+videosdk-plugins-resemble,"coding,visual","coding,long_context",GPT-5 (high),0.0,0.0,True,100.0,True,True,False,False,True,False,False,False
+heormodel,"coding,science_reasoning","coding,math",Kimi K2 Thinking,82.0659124853257,76.76957379459022,False,94.64285714285714,True,False,False,True,True,False,True,False
+hisia-sdk,"coding,science_reasoning","coding,visual",GPT-5 (high),0.0,0.0,True,100.0,True,False,False,True,True,True,False,False
+marcopolo-pytorch,"coding,science_reasoning","coding,visual,math",GPT-5 (high),0.0,0.0,True,100.0,True,False,False,True,True,True,True,False
+nppy,"coding,visual,science_reasoning","coding,visual",GPT-5 (high),0.0,0.0,True,100.0,True,True,False,True,True,True,False,False
+tfx,"coding,math","coding,math,visual",GPT-5 (high),0.0,0.0,True,100.0,True,False,True,False,True,True,True,False
+crystalmedia,"coding,visual",coding,o3,82.63921470871128,82.63921470871128,False,94.5945945945946,True,True,False,False,True,False,False,False
+facerecog-lbph,"coding,visual","coding,visual",GPT-5 (high),0.0,0.0,True,100.0,True,True,False,False,True,True,False,False
+colorsysx,"coding,visual",coding,o3,82.63921470871128,82.63921470871128,False,94.5945945945946,True,True,False,False,True,False,False,False
+iflow-mcp_phelanshao_abacus-mcp-server,"coding,science_reasoning","science_reasoning,coding",Grok 4,44.36709902234839,64.01819015612344,True,100.0,True,False,False,True,True,False,False,True
+kinship-vis,"coding,science_reasoning","coding,math",Kimi K2 Thinking,82.0659124853257,76.76957379459022,False,94.64285714285714,True,False,False,True,True,False,True,False
+ratecurves,"coding,math","coding,math",Kimi K2 Thinking,82.0659124853257,76.76957379459022,True,98.13664596273291,True,False,True,False,True,False,True,False
+algopack,"coding,math","coding,instruction_following",o3,82.63921470871128,82.63921470871128,False,93.61702127659575,True,False,True,False,True,False,False,False
+primerserver2,"coding,science_reasoning","coding,visual",GPT-5 (high),0.0,0.0,True,100.0,True,False,False,True,True,True,False,False
+roc-utils,"coding,math","coding,math,visual",GPT-5 (high),0.0,0.0,True,100.0,True,False,True,False,True,True,True,False
+pqblocks-population-anneal,"coding,math","coding,math,science_reasoning",Grok 4,44.36709902234839,64.01819015612344,True,98.93617021276597,True,False,True,False,True,False,True,True
+blase,"coding,science_reasoning","coding,instruction_following,math",GPT-5 mini (high),45.353229197846936,45.353229197846936,False,91.96428571428571,True,False,False,True,True,False,True,False
+omegapy,"coding,science_reasoning","coding,math,instruction_following",GPT-5 mini (high),45.353229197846936,45.353229197846936,False,91.96428571428571,True,False,False,True,True,False,True,False
+geometrykit,"coding,visual,math",coding,o3,82.63921470871128,82.63921470871128,False,93.61702127659575,True,True,True,False,True,False,False,False
+humanized-hash,"coding,visual","coding,visual",GPT-5 (high),0.0,0.0,True,100.0,True,True,False,False,True,True,False,False
+monocle3-python,"coding,science_reasoning","coding,math,long_context",GPT-5 (high),0.0,0.0,True,100.0,True,False,False,True,True,False,True,False
+StateMint,"coding,math,science_reasoning","coding,math",Kimi K2 Thinking,82.0659124853257,76.76957379459022,False,94.64285714285714,True,False,True,True,True,False,True,False
+chumpy-fixed,"coding,math","coding,math",Kimi K2 Thinking,82.0659124853257,76.76957379459022,True,98.13664596273291,True,False,True,False,True,False,True,False
+gawseed-tcorex,"coding,math","coding,math",Kimi K2 Thinking,82.0659124853257,76.76957379459022,True,98.13664596273291,True,False,True,False,True,False,True,False
+fpcross,"coding,math","coding,visual,math",GPT-5 (high),0.0,0.0,True,100.0,True,False,True,False,True,True,True,False
+causalinfo,"coding,math","coding,math",Kimi K2 Thinking,82.0659124853257,76.76957379459022,True,98.13664596273291,True,False,True,False,True,False,True,False

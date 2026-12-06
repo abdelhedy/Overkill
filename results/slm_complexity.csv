@@ -1,0 +1,361 @@
+group,level,complexity,skills
+MATH,1,1,math
+MATH,1,4,"knowledge_qa,math"
+MATH,1,1,math
+MATH,1,4,"knowledge_qa,math"
+MATH,1,4,math
+MATH,1,4,math
+MATH,1,4,math
+MATH,1,4,"knowledge_qa,math"
+MATH,1,4,math
+MATH,1,3,math
+MATH,1,4,"math,knowledge_qa"
+MATH,1,1,math
+MATH,1,2,math
+MATH,1,1,math
+MATH,1,1,math
+MATH,1,3,math
+MATH,1,4,math
+MATH,1,2,math
+MATH,1,3,math
+MATH,1,4,"knowledge_qa,math"
+MATH,1,4,math
+MATH,1,3,math
+MATH,1,1,math
+MATH,1,4,math
+MATH,1,4,math
+MATH,1,1,math
+MATH,1,1,math
+MATH,1,4,math
+MATH,1,2,math
+MATH,1,4,math
+MATH,1,4,math
+MATH,1,2,math
+MATH,1,1,math
+MATH,1,4,math
+MATH,1,2,math
+MATH,1,2,math
+MATH,1,2,math
+MATH,1,1,math
+MATH,1,4,math
+MATH,1,2,math
+MATH,2,2,math
+MATH,2,1,math
+MATH,2,1,knowledge_qa
+MATH,2,2,math
+MATH,2,4,math
+MATH,2,1,math
+MATH,2,1,math
+MATH,2,1,math
+MATH,2,4,math
+MATH,2,4,math
+MATH,2,4,math
+MATH,2,1,math
+MATH,2,1,math
+MATH,2,2,math
+MATH,2,4,math
+MATH,2,1,math
+MATH,2,2,math
+MATH,2,3,math
+MATH,2,1,math
+MATH,2,1,math
+MATH,2,3,math
+MATH,2,2,math
+MATH,2,1,math
+MATH,2,4,"math,knowledge_qa"
+MATH,2,2,math
+MATH,2,4,math
+MATH,2,1,math
+MATH,2,1,math
+MATH,2,1,math
+MATH,2,3,"math,knowledge_qa"
+MATH,2,3,math
+MATH,2,3,math
+MATH,2,4,math
+MATH,2,3,"math,knowledge_qa"
+MATH,2,2,math
+MATH,2,3,math
+MATH,2,2,math
+MATH,2,2,math
+MATH,2,4,instruction_following
+MATH,2,4,"knowledge_qa,math"
+MATH,3,1,math
+MATH,3,2,math
+MATH,3,1,math
+MATH,3,4,math
+MATH,3,3,math
+MATH,3,4,"knowledge_qa,math"
+MATH,3,4,math
+MATH,3,4,math
+MATH,3,4,math
+MATH,3,4,math
+MATH,3,1,math
+MATH,3,3,math
+MATH,3,1,math
+MATH,3,4,math
+MATH,3,4,math
+MATH,3,1,math
+MATH,3,3,math
+MATH,3,3,"math,science_reasoning"
+MATH,3,1,math
+MATH,3,3,"knowledge_qa,math"
+MATH,3,1,math
+MATH,3,4,math
+MATH,3,4,math
+MATH,3,2,math
+MATH,3,2,math
+MATH,3,3,math
+MATH,3,4,"math,knowledge_qa"
+MATH,3,2,math
+MATH,3,4,math
+MATH,3,1,math
+MATH,3,4,math
+MATH,3,4,math
+MATH,3,4,math
+MATH,3,4,math
+MATH,3,4,math
+MATH,3,4,math
+MATH,3,4,math
+MATH,3,1,math
+MATH,3,2,math
+MATH,3,2,math
+MATH,4,4,math
+MATH,4,4,math
+MATH,4,4,math
+MATH,4,4,math
+MATH,4,4,"math,knowledge_qa"
+MATH,4,4,math
+MATH,4,3,math
+MATH,4,4,math
+MATH,4,4,math
+MATH,4,3,math
+MATH,4,3,math
+MATH,4,4,math
+MATH,4,4,math
+MATH,4,4,math
+MATH,4,4,"knowledge_qa,math"
+MATH,4,4,math
+MATH,4,4,"math,knowledge_qa"
+MATH,4,3,math
+MATH,4,3,math
+MATH,4,1,math
+MATH,4,4,math
+MATH,4,4,"knowledge_qa,agentic_tool_use"
+MATH,4,2,math
+MATH,4,4,math
+MATH,4,3,math
+MATH,4,1,math
+MATH,4,2,"knowledge_qa,math"
+MATH,4,3,math
+MATH,4,1,math
+MATH,4,3,"knowledge_qa,math"
+MATH,4,2,math
+MATH,4,4,"knowledge_qa,math"
+MATH,4,2,math
+MATH,4,4,math
+MATH,4,4,"math,knowledge_qa"
+MATH,4,3,"knowledge_qa,math"
+MATH,4,3,math
+MATH,4,2,math
+MATH,4,4,"knowledge_qa,math"
+MATH,4,4,math
+MATH,5,4,"math,knowledge_qa"
+MATH,5,4,math
+MATH,5,1,math
+MATH,5,3,math
+MATH,5,4,math
+MATH,5,4,"math,knowledge_qa"
+MATH,5,4,math
+MATH,5,1,math
+MATH,5,2,math
+MATH,5,4,math
+MATH,5,4,math
+MATH,5,4,math
+MATH,5,4,math
+MATH,5,4,math
+MATH,5,1,math
+MATH,5,2,math
+MATH,5,2,math
+MATH,5,1,math
+MATH,5,4,math
+MATH,5,4,math
+MATH,5,2,math
+MATH,5,4,math
+MATH,5,4,math
+MATH,5,4,"knowledge_qa,math"
+MATH,5,3,math
+MATH,5,4,math
+MATH,5,4,"knowledge_qa,math"
+MATH,5,4,"math,knowledge_qa"
+MATH,5,1,math
+MATH,5,3,math
+MATH,5,4,"math,knowledge_qa"
+MATH,5,5,"knowledge_qa,math"
+MATH,5,4,math
+MATH,5,4,math
+MATH,5,4,math
+MATH,5,3,"knowledge_qa,math"
+MATH,5,4,"math,knowledge_qa"
+MATH,5,3,math
+MATH,5,4,math
+MATH,5,3,math
+ARC,1,1,knowledge_qa
+ARC,1,2,"knowledge_qa,agentic_tool_use"
+ARC,1,1,instruction_following
+ARC,1,1,"knowledge_qa,instruction_following"
+ARC,1,4,"knowledge_qa,agentic_tool_use"
+ARC,1,2,"knowledge_qa,agentic_tool_use"
+ARC,1,1,knowledge_qa
+ARC,1,2,knowledge_qa
+ARC,1,2,"knowledge_qa,agentic_tool_use"
+ARC,1,2,"knowledge_qa,agentic_tool_use"
+ARC,1,2,knowledge_qa
+ARC,1,1,knowledge_qa
+ARC,1,4,"science_reasoning,knowledge_qa"
+ARC,1,2,knowledge_qa
+ARC,1,2,"knowledge_qa,agentic_tool_use"
+ARC,1,4,"science_reasoning,knowledge_qa,instruction_following,math"
+ARC,1,2,math
+ARC,1,1,knowledge_qa
+ARC,1,2,knowledge_qa
+ARC,1,2,"visual,agentic_tool_use"
+ARC,1,2,knowledge_qa
+ARC,1,1,science_reasoning
+ARC,1,2,science_reasoning
+ARC,1,2,"knowledge_qa,agentic_tool_use"
+ARC,1,1,instruction_following
+ARC,1,2,"instruction_following,agentic_tool_use"
+ARC,1,2,"knowledge_qa,agentic_tool_use"
+ARC,1,1,knowledge_qa
+ARC,1,1,knowledge_qa
+ARC,1,4,"knowledge_qa,science_reasoning,instruction_following,agentic_tool_use"
+ARC,1,4,"knowledge_qa,agentic_tool_use"
+ARC,1,2,"knowledge_qa,agentic_tool_use"
+ARC,1,2,"knowledge_qa,agentic_tool_use"
+ARC,1,1,knowledge_qa
+ARC,1,2,instruction_following
+ARC,1,1,knowledge_qa
+ARC,1,2,"knowledge_qa,agentic_tool_use"
+ARC,1,4,"knowledge_qa,science_reasoning"
+ARC,1,2,knowledge_qa
+ARC,1,2,"knowledge_qa,agentic_tool_use"
+ARC,2,4,"math,science_reasoning"
+ARC,2,2,"knowledge_qa,agentic_tool_use"
+ARC,2,2,science_reasoning
+ARC,2,2,"knowledge_qa,agentic_tool_use"
+ARC,2,1,knowledge_qa
+ARC,2,2,"knowledge_qa,agentic_tool_use"
+ARC,2,2,math
+ARC,2,1,instruction_following
+ARC,2,2,science_reasoning
+ARC,2,1,science_reasoning
+ARC,2,1,instruction_following
+ARC,2,1,instruction_following
+ARC,2,2,"knowledge_qa,agentic_tool_use"
+ARC,2,1,"knowledge_qa,science_reasoning"
+ARC,2,2,knowledge_qa
+ARC,2,2,math
+ARC,2,2,knowledge_qa
+ARC,2,2,"knowledge_qa,agentic_tool_use"
+ARC,2,2,"knowledge_qa,agentic_tool_use"
+ARC,2,2,"knowledge_qa,agentic_tool_use"
+ARC,2,2,"knowledge_qa,agentic_tool_use"
+ARC,2,4,"math,science_reasoning"
+ARC,2,2,"knowledge_qa,agentic_tool_use"
+ARC,2,2,knowledge_qa
+ARC,2,1,knowledge_qa
+ARC,2,1,knowledge_qa
+ARC,2,2,knowledge_qa
+ARC,2,1,science_reasoning
+ARC,2,1,knowledge_qa
+ARC,2,4,"math,science_reasoning"
+ARC,2,2,science_reasoning
+ARC,2,2,"knowledge_qa,agentic_tool_use"
+ARC,2,2,math
+ARC,2,2,"knowledge_qa,agentic_tool_use"
+ARC,2,1,science_reasoning
+ARC,2,1,science_reasoning
+ARC,2,4,knowledge_qa
+ARC,2,1,knowledge_qa
+ARC,2,2,"knowledge_qa,agentic_tool_use"
+ARC,2,2,agentic_tool_use
+GSM8K vs AIME,1,2,math
+GSM8K vs AIME,1,2,math
+GSM8K vs AIME,1,3,math
+GSM8K vs AIME,1,4,"knowledge_qa,math"
+GSM8K vs AIME,1,2,math
+GSM8K vs AIME,1,3,math
+GSM8K vs AIME,1,2,math
+GSM8K vs AIME,1,2,math
+GSM8K vs AIME,1,3,math
+GSM8K vs AIME,1,1,math
+GSM8K vs AIME,1,3,"math,knowledge_qa"
+GSM8K vs AIME,1,4,math
+GSM8K vs AIME,1,4,math
+GSM8K vs AIME,1,2,math
+GSM8K vs AIME,1,4,math
+GSM8K vs AIME,1,2,math
+GSM8K vs AIME,1,4,math
+GSM8K vs AIME,1,2,math
+GSM8K vs AIME,1,2,math
+GSM8K vs AIME,1,1,math
+GSM8K vs AIME,1,3,math
+GSM8K vs AIME,1,4,"math,knowledge_qa"
+GSM8K vs AIME,1,2,math
+GSM8K vs AIME,1,4,math
+GSM8K vs AIME,1,1,math
+GSM8K vs AIME,1,3,math
+GSM8K vs AIME,1,2,math
+GSM8K vs AIME,1,2,"knowledge_qa,agentic_tool_use"
+GSM8K vs AIME,1,3,math
+GSM8K vs AIME,1,4,math
+GSM8K vs AIME,1,4,math
+GSM8K vs AIME,1,3,math
+GSM8K vs AIME,1,4,math
+GSM8K vs AIME,1,3,math
+GSM8K vs AIME,1,3,math
+GSM8K vs AIME,1,3,math
+GSM8K vs AIME,1,4,math
+GSM8K vs AIME,1,4,math
+GSM8K vs AIME,1,3,math
+GSM8K vs AIME,1,2,math
+GSM8K vs AIME,2,3,"math,knowledge_qa"
+GSM8K vs AIME,2,5,"math,knowledge_qa"
+GSM8K vs AIME,2,4,"math,knowledge_qa"
+GSM8K vs AIME,2,4,"math,knowledge_qa,agentic_tool_use"
+GSM8K vs AIME,2,4,"math,knowledge_qa"
+GSM8K vs AIME,2,4,math
+GSM8K vs AIME,2,4,"knowledge_qa,math"
+GSM8K vs AIME,2,2,math
+GSM8K vs AIME,2,2,math
+GSM8K vs AIME,2,4,math
+GSM8K vs AIME,2,4,"science_reasoning,math"
+GSM8K vs AIME,2,4,math
+GSM8K vs AIME,2,4,"math,knowledge_qa"
+GSM8K vs AIME,2,5,"math,knowledge_qa"
+GSM8K vs AIME,2,4,math
+GSM8K vs AIME,2,4,"math,knowledge_qa"
+GSM8K vs AIME,2,2,math
+GSM8K vs AIME,2,4,"math,coding,knowledge_qa,instruction_following"
+GSM8K vs AIME,2,4,"knowledge_qa,coding,instruction_following"
+GSM8K vs AIME,2,3,math
+GSM8K vs AIME,2,4,"knowledge_qa,math"
+GSM8K vs AIME,2,2,math
+GSM8K vs AIME,2,5,"knowledge_qa,math"
+GSM8K vs AIME,2,3,math
+GSM8K vs AIME,2,4,"math,knowledge_qa"
+GSM8K vs AIME,2,3,"knowledge_qa,math"
+GSM8K vs AIME,2,4,"math,knowledge_qa"
+GSM8K vs AIME,2,5,math
+GSM8K vs AIME,2,4,math
+GSM8K vs AIME,2,2,math
+GSM8K vs AIME,2,4,"math,knowledge_qa"
+GSM8K vs AIME,2,4,"coding,science_reasoning"
+GSM8K vs AIME,2,3,math
+GSM8K vs AIME,2,4,"math,knowledge_qa"
+GSM8K vs AIME,2,4,math
+GSM8K vs AIME,2,4,"math,knowledge_qa"
+GSM8K vs AIME,2,4,"math,knowledge_qa"
+GSM8K vs AIME,2,4,math
+GSM8K vs AIME,2,2,math
+GSM8K vs AIME,2,4,"math,knowledge_qa,agentic_tool_use"
